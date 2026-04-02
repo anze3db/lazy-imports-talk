@@ -8,7 +8,7 @@ if TYPE_CHECKING:
 def main() -> SlowClass:
     from slow_import import SlowClass, hello
 
-    print("Running main()")
+    print("main_inline: Running main()")
     hello()
     return SlowClass()
 

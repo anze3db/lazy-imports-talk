@@ -1,13 +1,13 @@
-print("Preparing hello(), this will take a while")
+print("slow_import: Preparing hello(), this will take a while")
 import time
 
 time.sleep(3)
 
-print("Done!")
+print("slow_import: Done!")
 
 
 def hello():
-    print("Olá")
+    print("slow_import: Olá")
 
 
 class SlowClass:

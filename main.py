@@ -4,7 +4,7 @@ from slow_import import SlowClass, hello
 
 
 def main() -> SlowClass:
-    print("Running main()")
+    print("main: Running main()")
     hello()
     return SlowClass()
 

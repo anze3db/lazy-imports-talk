@@ -4,7 +4,7 @@ lazy from slow_import import SlowClass, hello
 
 
 def main() -> SlowClass:
-    print("Running main()")
+    print("main_lazy: Running main()")
     hello()
     return SlowClass()
 

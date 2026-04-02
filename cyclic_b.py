@@ -8,4 +8,4 @@ def function_b(depth=0):
 
 
 if __name__ == "__main__":
-    print(function_b())
+    print("cyclic_b:", function_b())
